@@ -47,7 +47,9 @@
 - `资源库\我的资源库`：Serpent 库（3 项）。
 - ⚠️ **重复问题**：用户反馈下载的很多图片重复。原因：Civitai 翻页 `Most+Reactions` 会跨页返回重复 + 我脚本用 `$start+$i` 编号在重跑时可能覆盖/重复。**重下时用 content-hash 去重**（下载后按文件 hash 去重，或用 url hash 去重后不翻页太多）。
 
-## 3. Grok 生图（已接入，质量顶级）
+## 3. 旧：Grok 生图（2026-11-29 起停用）
+
+> 本节只是历史记录，**不是操作说明**。Grok/xAI 已无可用额度，禁止用于新文章或自动流程；现行封面规则以 `docs/site-protocol.md` 第三节为准。
 
 - **xAI Grok API**：密钥在 `C:\Users\Administrator\Desktop\GrokAPI.txt` 第 1 行（`xai-...`）。生图端点：`POST https://api.x.ai/v1/images/generations`，body `{model:"grok-imagine-image-quality", prompt:"...", n:1, aspect_ratio:"16:9"}`，返回 `data[0].url`（**临时 URL，立即下载固化**）。
 - 已用它生成：站点版图 8 卡素材图（`资源库` 相关…实际放 `public/assets/images/portal/`）+ 3 篇文章封面（`public/assets/images/posts/*-grok-cover.jpg`）。

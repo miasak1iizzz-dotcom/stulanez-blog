@@ -5,4 +5,4 @@ alwaysApply: false
 ---
 
 内容发布规则见协议文章（https://stulanez.com/posts/site-protocol/）。MDX 组件必须 import 并在浏览器验证实际渲染。
-新文章封面必须用桌面 Grok API 新生成，禁止复用站内旧图；落盘 public/assets/images/posts/*-grok-cover.jpg，图上不硬写中文标题。凭证仅本机使用，不进入日志或提交。
+文章封面可不设。需要封面时，优先使用与文章直接相关、来源清楚的自有或已授权素材；不要默认使用 Grok/xAI 或其他付费生图 API，也不要把任何凭证、端点或请求模板写入仓库或日志。图上的中文标题交给网页排版。
